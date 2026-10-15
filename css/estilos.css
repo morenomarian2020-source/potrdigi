@@ -1,0 +1,13 @@
+body {
+    background-color: #6DA9C7;}
+h1 { color: #B38989;
+   background-color: #471961;
+    text-decoration: underline;
+  text-align: center;}
+.rojo { color: #2D34E0; text-decoration: underline; font-size: 35px;}
+.verde { color: green;}
+.rosa { color: pink; text-decoration: underline; font-size: 37px;}
+.prepa { color: green; text-decoration: underline; font-size: 35px;}
+.parra { text-align: center;
+font-size: 20px;}
+.tata { font-size: 25px;}
