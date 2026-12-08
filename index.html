@@ -20,29 +20,28 @@
   </header>
 
   <nav class="main-nav" aria-label="Navegación principal">
-    <a href="#receta">La receta</a><a href="#historia">Historia</a><a href="#galeria">Galería</a><a href="#video">Video</a><a href="#contacto">Contacto</a>
-    <button id="contrast-toggle" class="contrast-toggle" type="button" aria-pressed="false">Modo alto contraste</button>
+    <a href="#contacto">Contacto</a>
   </nav>
 
   <main>
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy"><p class="eyebrow">Un clásico de nuestra mesa</p><h1 id="hero-title">Empanadas de carne <em>argentinas</em></h1><p>Doraditas por fuera, jugosas por dentro y con ese relleno casero que siempre invita a compartir.</p><a class="button" href="#receta">Ver la receta <span aria-hidden="true">↓</span></a></div>
+      <div class="hero-copy"><p class="eyebrow">Una receta bien nuestra</p><h1 id="hero-title">Empanadas de carne <em>argentinas</em></h1><p>Con carne, cebolla y aceitunas: una receta rica y fácil para preparar en casa.</p><a class="button" href="#receta">Empezar a cocinar <span aria-hidden="true">↓</span></a></div>
       <figure class="hero-photo"><img src="./imagenes/empanada.jpeg" alt="Empanadas argentinas recién preparadas"><figcaption>Receta casera para compartir</figcaption></figure>
     </section>
 
     <div class="content-grid">
       <div class="main-column">
         <section class="recipe-card" id="receta">
-          <div class="section-heading"><p class="eyebrow">A cocinar</p><h2>La receta</h2><p>Ingredientes sencillos y unos pocos pasos para preparar 12 empanadas.</p></div>
+          <div class="section-heading"><p class="eyebrow">A cocinar</p><h2>Ingredientes y preparación</h2><p>Con estas cantidades salen unas 12 empanadas.</p></div>
           <div class="recipe-columns">
             <section class="recipe-part ingredients"><h3>Ingredientes</h3><ul><li>12 tapas de empanada</li><li>500 g de carne picada</li><li>2 cebollas y 1 morrón rojo</li><li>2 huevos duros y 1 huevo batido</li><li>50 g de aceitunas verdes</li><li>Cebollín</li><li>Comino, pimentón y ají molido</li><li>Sal, pimienta y aceite</li></ul></section>
             <section class="recipe-part preparation"><h3>Preparación</h3><ol><li>Picá las cebollas y el morrón; cocinalos con un poco de aceite.</li><li>Sumá la carne y cociná hasta que esté bien hecha.</li><li>Condimentá con comino, pimentón, ají molido, sal y pimienta.</li><li>Dejá enfriar y agregá los huevos duros, las aceitunas y el cebollín.</li><li>Poné una cucharada de relleno en cada tapa y cerrá con repulgue.</li><li>Pintá con huevo batido y horneá a temperatura alta por 20–30 minutos, hasta dorar.</li></ol></section>
           </div>
         </section>
 
-        <section class="gallery-card" id="galeria"><div class="section-heading"><p class="eyebrow">Recién salidas del horno</p><h2>Una receta para compartir</h2></div><img src="./imagenes/empanada.jpeg" alt="Empanada de carne lista para disfrutar" loading="lazy"><p class="caption">El repulgue ayuda a cerrar el relleno y le da a cada empanada su forma tradicional.</p></section>
+        <section class="gallery-card" id="galeria"><div class="section-heading"><p class="eyebrow">Para tener en cuenta</p><h2>Un buen repulgue las cierra bien</h2></div><img src="./imagenes/empanada.jpeg" alt="Empanada de carne lista para disfrutar" loading="lazy"><p class="caption">Apretá bien los bordes para que el relleno no se escape mientras se cocinan.</p></section>
 
-        <section class="story-card" id="historia"><p class="eyebrow">Un poquito de historia</p><h2>Tradición argentina en cada repulgue</h2><p>Las empanadas forman parte de la cocina cotidiana argentina. Cada región y cada familia les da su propio toque: cambia el relleno, el repulgue y hasta la forma de cocinarlas. Esta versión de carne es una invitación a preparar, compartir y disfrutar.</p></section>
+        <section class="story-card" id="historia"><p class="eyebrow">Un clásico de acá</p><h2>Cada casa tiene su versión</h2><p>Hay muchas formas de hacer empanadas: al horno o fritas, con distintos rellenos y repulgues. Esta es una versión de carne sencilla, para preparar y compartir.</p></section>
       </div>
       <aside class="side-column">
         <section class="video-card" id="video"><p class="eyebrow">Paso a paso</p><h2>También podés verlo</h2><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/Oq2fUsdqt6A" title="Video de receta de empanadas argentinas" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p>Un video para acompañar la preparación.</p></section>
@@ -53,13 +52,5 @@
   </main>
 
   <footer><a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">🥟</span><span>Empanadas <b>argentinas</b></span></a><p>Una receta casera para compartir.</p><a class="back-top" href="#inicio">Volver arriba ↑</a></footer>
-  <script>
-    const toggle = document.querySelector('#contrast-toggle');
-    toggle.addEventListener('click', () => {
-      const enabled = document.body.classList.toggle('high-contrast');
-      toggle.setAttribute('aria-pressed', String(enabled));
-      toggle.textContent = enabled ? 'Desactivar alto contraste' : 'Modo alto contraste';
-    });
-  </script>
 </body>
 </html>
