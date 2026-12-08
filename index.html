@@ -21,6 +21,7 @@
 
   <nav class="main-nav" aria-label="Navegación principal">
     <a href="#contacto">Contacto</a>
+    <button id="contrast-toggle" class="contrast-toggle" type="button" aria-pressed="false">Modo inclusivo</button>
   </nav>
 
   <main>
@@ -42,6 +43,12 @@
         <section class="gallery-card" id="galeria"><div class="section-heading"><p class="eyebrow">Para tener en cuenta</p><h2>Un buen repulgue las cierra bien</h2></div><img src="./imagenes/empanada.jpeg" alt="Empanada de carne lista para disfrutar" loading="lazy"><p class="caption">Apretá bien los bordes para que el relleno no se escape mientras se cocinan.</p></section>
 
         <section class="story-card" id="historia"><p class="eyebrow">Un clásico de acá</p><h2>Cada casa tiene su versión</h2><p>Hay muchas formas de hacer empanadas: al horno o fritas, con distintos rellenos y repulgues. Esta es una versión de carne sencilla, para preparar y compartir.</p></section>
+
+        <section class="more-links" aria-labelledby="more-links-title"><p class="eyebrow">Para seguir leyendo</p><h2 id="more-links-title">Más sobre empanadas</h2><ul>
+          <li><a href="https://artsandculture.google.com/story/de-la-antigua-persia-a-los-andes-el-largo-viaje-de-la-empanada-gustar/TwXRamw9CP5rjA?hl=es-AR" target="_blank" rel="noopener noreferrer">La historia de las empanadas y cómo llegaron a América</a></li>
+          <li><a href="https://alicante.com.ar/receta/263-receta-empanadas-de-pollo/" target="_blank" rel="noopener noreferrer">Receta de empanadas de pollo</a></li>
+          <li><a href="https://www.eltrecetv.com.ar/cucinare/receta/empanadas-de-jamon-y-queso/" target="_blank" rel="noopener noreferrer">Receta de empanadas de jamón y queso</a></li>
+        </ul></section>
       </div>
       <aside class="side-column">
         <section class="video-card" id="video"><p class="eyebrow">Paso a paso</p><h2>También podés verlo</h2><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/Oq2fUsdqt6A" title="Video de receta de empanadas argentinas" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p>Un video para acompañar la preparación.</p></section>
@@ -52,5 +59,13 @@
   </main>
 
   <footer><a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">🥟</span><span>Empanadas <b>argentinas</b></span></a><p>Una receta casera para compartir.</p><a class="back-top" href="#inicio">Volver arriba ↑</a></footer>
+  <script>
+    const toggle = document.querySelector('#contrast-toggle');
+    toggle.addEventListener('click', () => {
+      const enabled = document.body.classList.toggle('high-contrast');
+      toggle.setAttribute('aria-pressed', String(enabled));
+      toggle.textContent = enabled ? 'Desactivar modo inclusivo' : 'Modo inclusivo';
+    });
+  </script>
 </body>
 </html>
